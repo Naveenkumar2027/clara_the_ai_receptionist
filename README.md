@@ -22,7 +22,7 @@ CLARA is an intelligent virtual receptionist designed specifically for **Indian 
 
 ### 🎯 Key Highlights
 - 🌍 **Multi-language Support**: Hindi, Tamil, Telugu, Kannada, and more
-- 📱 **Responsive Design**: Works perfectly on desktop, tablet, and mobile
+- 📱 **Responsive Design**: made for an embedded device
 - 🎤 **Voice-Enabled**: Natural conversation in regional languages
 - 📞 **Live Video Calls**: Integrated video calling for remote consultations
 - 📅 **Smart Scheduling**: Appointment booking with faculty availability
